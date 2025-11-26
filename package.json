@@ -1,0 +1,10 @@
+{
+  "name": "LubanDemo",
+  "uuid": "a527ddb1-04ce-4c10-99cc-49686f27073d",
+  "creator": {
+    "version": "3.8.7"
+  },
+  "devDependencies": {
+    "buffer": "^6.0.3"
+  }
+}
